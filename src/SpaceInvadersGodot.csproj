@@ -1,0 +1,10 @@
+<Project Sdk="Godot.NET.Sdk/4.6.1">
+  <!-- Ajuste a versão do SDK acima se necessário; para Godot 4.4+ use 4.4.0 -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <AssemblyName>SpaceInvadersGodot</AssemblyName>
+    <RootNamespace>SpaceInvadersGodot</RootNamespace>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,26 @@
+# ── Godot ────────────────────────────────────────────────────────────────────
+.godot/
+*.uid
+
+# Export presets (contém caminhos locais)
+export_presets.cfg
+
+# ── .NET / C# ─────────────────────────────────────────────────────────────────
+obj/
+bin/
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncrunch*
+_NCrunch_*
+
+# ── Build output ──────────────────────────────────────────────────────────────
+dist/
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
